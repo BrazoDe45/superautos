@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1763644842826,
+    "nombre": "sergio",
+    "telefono": "123",
+    "fecha": "2025-11-29",
+    "autoId": "1763603319408"
+  },
+  {
+    "id": 1764296968801,
+    "nombre": "Fernando De la Torre",
+    "telefono": "12345678",
+    "fecha": "2025-12-05",
+    "autoId": "1763603319408"
+  },
+  {
+    "id": 1764297111236,
+    "nombre": "Fernando",
+    "telefono": "12345678",
+    "fecha": "2025-11-29",
+    "autoId": "1763609160183"
+  },
+  {
+    "id": 1764299180945,
+    "nombre": "Fernando",
+    "telefono": "12345678",
+    "fecha": "2025-11-29",
+    "autoId": "1763609160183"
+  },
+  {
+    "id": 1764300022446,
+    "nombre": "Fernando",
+    "telefono": "1234567",
+    "fecha": "2025-12-05",
+    "autoId": "1763609160183"
+  },
+  {
+    "id": 1764350887019,
+    "nombre": "Fernando",
+    "telefono": "12345",
+    "fecha": "2025-12-05",
+    "autoId": "1763609160183"
+  }
+]

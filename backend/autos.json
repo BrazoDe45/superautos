@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1763603319408,
+    "marca": "Nokia",
+    "modelo": "Toyota",
+    "precio": 700,
+    "descripcion": "Toyotota",
+    "imagen": "/autos/1763603319387-challenger.jpg"
+  },
+  {
+    "id": 1763609160183,
+    "marca": "Nissan",
+    "modelo": "Sentra",
+    "precio": 50000,
+    "descripcion": "Nissan Sentra Azul",
+    "imagen": "/autos/1763609160180-sentra.jpg"
+  }
+]
